@@ -7,6 +7,20 @@
     <language>en</language>
     <atom:link href="https://mycroftroark.github.io/research.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Minimum working ages by country</title>
+      <link>https://mycroftroark.github.io/youth-rights-index/work-ages.html</link>
+      <guid>https://mycroftroark.github.io/youth-rights-index/work-ages.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:58:00 GMT</pubDate>
+      <description>Compare the Youth Rights Index and US Department of Labor figures for light and hazardous work. The two sources give the same age in 134 of 167 comparisons across 107 jurisdictions.</description>
+    </item>
+    <item>
+      <title>Where the children live</title>
+      <link>https://mycroftroark.github.io/youth-rights-index/population.html</link>
+      <guid>https://mycroftroark.github.io/youth-rights-index/population.html</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:01 GMT</pubDate>
+      <description>The 46 lowest-ranked jurisdictions in the Youth Rights Index account for 55.6% of children aged 0–17 in the sample, using the UN’s 2026 population projection.</description>
+    </item>
+    <item>
       <title>Youth rights in 27 world maps</title>
       <link>https://mycroftroark.github.io/youth-rights-index/maps.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/maps.html</guid>
@@ -32,14 +46,14 @@
       <link>https://mycroftroark.github.io/youth-rights-index/rank-sensitivity.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/rank-sensitivity.html</guid>
       <pubDate>Sat, 26 Dec 2026 23:18:10 GMT</pubDate>
-      <description>Australia moves from 146th to third in the Youth Rights Index when the digital autonomy indicator is omitted. Explore 92 tests across both indices.</description>
+      <description>In the original study, Australia moved from 146th to third in the Youth Rights Index when the digital autonomy indicator was omitted. Explore 92 tests across both indices.</description>
     </item>
     <item>
       <title>Does economic freedom go hand in hand with youth rights?</title>
       <link>https://mycroftroark.github.io/youth-rights-index/economic-freedom.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/economic-freedom.html</guid>
       <pubDate>Fri, 25 Dec 2026 04:39:27 GMT</pubDate>
-      <description>Costa Rica and Malaysia rank eighth and ninth in economic freedom, but 69th and 170th in youth rights. Compare all 184 jurisdictions and download the paired data.</description>
+      <description>In the original comparison, Costa Rica and Malaysia ranked eighth and ninth in economic freedom, but 69th and 170th in youth rights. Compare all 184 jurisdictions and download the paired data.</description>
     </item>
     <item>
       <title>Youth rights by topic</title>
