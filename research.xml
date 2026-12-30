@@ -7,18 +7,32 @@
     <language>en</language>
     <atom:link href="https://mycroftroark.github.io/research.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Trace a legal score</title>
+      <link>https://mycroftroark.github.io/youth-rights-index/sources.html</link>
+      <guid>https://mycroftroark.github.io/youth-rights-index/sources.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:14:54 GMT</pubDate>
+      <description>Find the law, workbook cell and exceptions behind a youth rights grade. Filter by jurisdiction, activity or the type of evidence available.</description>
+    </item>
+    <item>
+      <title>How can five missing scores move 83 ranks?</title>
+      <link>https://mycroftroark.github.io/youth-rights-index/earnings.html</link>
+      <guid>https://mycroftroark.github.io/youth-rights-index/earnings.html</guid>
+      <pubDate>Tue, 29 Dec 2026 01:14:54 GMT</pubDate>
+      <description>In the December 27 study, filling five gaps in the data on control of earnings moved 83 jurisdictions. Switch the findings on and off to see why.</description>
+    </item>
+    <item>
       <title>Minimum working ages by country</title>
       <link>https://mycroftroark.github.io/youth-rights-index/work-ages.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/work-ages.html</guid>
       <pubDate>Tue, 29 Dec 2026 00:58:00 GMT</pubDate>
-      <description>Compare the Youth Rights Index and US Department of Labor figures for light and hazardous work. The two sources give the same age in 134 of 167 comparisons across 107 jurisdictions.</description>
+      <description>Compare the Youth Rights Index and US Department of Labor figures for light and hazardous work. The two sources give the same age in 136 of 167 comparisons across 107 jurisdictions.</description>
     </item>
     <item>
       <title>Where the children live</title>
       <link>https://mycroftroark.github.io/youth-rights-index/population.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/population.html</guid>
       <pubDate>Mon, 28 Dec 2026 05:00:01 GMT</pubDate>
-      <description>The 46 lowest-ranked jurisdictions in the Youth Rights Index account for 55.6% of children aged 0–17 in the sample, using the UN’s 2026 population projection.</description>
+      <description>In the December 27 study, the 46 lowest-ranked jurisdictions account for 55.6% of children aged 0–17 in the sample, using the UN’s 2026 population projection.</description>
     </item>
     <item>
       <title>Youth rights in 27 world maps</title>
@@ -53,7 +67,7 @@
       <link>https://mycroftroark.github.io/youth-rights-index/economic-freedom.html</link>
       <guid>https://mycroftroark.github.io/youth-rights-index/economic-freedom.html</guid>
       <pubDate>Fri, 25 Dec 2026 04:39:27 GMT</pubDate>
-      <description>In the original comparison, Costa Rica and Malaysia ranked eighth and ninth in economic freedom, but 69th and 170th in youth rights. Compare all 184 jurisdictions and download the paired data.</description>
+      <description>Across 184 jurisdictions, the two rankings barely move together. Compare the original study with the revised legal grades and download both tables.</description>
     </item>
     <item>
       <title>Youth rights by topic</title>
