@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mycroftroark.github.io/sitemap.xml
+Sitemap: https://mycroftroark.github.io/sitemap.txt
+Sitemap: https://mycroftroark.github.io/global-liberty-index/sitemap.xml
+Sitemap: https://mycroftroark.github.io/youth-rights-index/sitemap.xml
 Sitemap: https://mycroftroark.github.io/research.xml
